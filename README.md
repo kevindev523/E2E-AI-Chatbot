@@ -42,7 +42,7 @@ End-to-end AI Chatbot is a project that aims to build a chatbot that can answer 
 - [x] Add UI ingest upload file
 - [x] Add login page
 - [x] Add pre-commit
-- [ ] Add docs
+- [x] Add docs
 - [ ] Nginx for http and https
 - [ ] K8s
 - [ ] CI/CD cloud (AWS/Azure)
@@ -66,7 +66,7 @@ poetry shell
 poetry install
 ```
 
-Build MongoDB, Mongo Express, Logstash, Elasticsearch and Kibana
+Build MongoDB, Mongo Express, Logstash, Elasticsearch, Kibana and Redis
 ```
 docker compose -f docker-compose-service.yml up
 poetry run python app.py --host 0.0.0.0 --port 8071
@@ -96,9 +96,9 @@ New version:
 <img src="https://user-images.githubusercontent.com/78080480/274782483-431171ec-c311-4754-bd58-8fb8ec79afd7.png">
 
 ### Ingest PDF:
-<img src="https://user-images.githubusercontent.com/78080480/241676731-aabdcdfe-fda6-475c-8306-b57e5f4e4b54.png">
+<img src="https://user-images.githubusercontent.com/78080480/274973411-23083447-f653-4ff4-b03c-57e4c19ac3e5.png">
 
-<p align="right">(<a href="#e2e-ai-chatbot-">back to top</a>)</p>
+<p align="right">(<a href="#e2e-ai-chatbot-🤖">back to top</a>)</p>
 
 ## Model
 1. GPT4ALL: Current best commercially licensable model based on GPT-J and trained by Nomic AI on the latest curated GPT4All dataset.
@@ -145,7 +145,7 @@ Quickly generate question 0.5(s)/question
 ## Impressive
 - From Langchain Framework: https://github.com/hwchase17/langchain
 - From GPT4All: https://github.com/nomic-ai/gpt4all
-<p align="right">(<a href="#e2e-ai-chatbot-">back to top</a>)</p>
+<p align="right">(<a href="#e2e-ai-chatbot-🤖">back to top</a>)</p>
 
 [stars-shield]: https://img.shields.io/github/stars/vnk8071/E2E-AI-Chatbot.svg?style=badge
 [stars-url]: https://github.com/vnk8071/E2E-AI-Chatbot/stargazers
